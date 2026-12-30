@@ -10,9 +10,9 @@ with sr.Microphone() as source:
         try:
             print("I'm Here")
             voice = r.recognize_google(audio)
-            tts = gTTS(voice,"en")
+            tts = gTTS(voice,lang="en")
             tts.save("melon.mp3")
-            os.system("mpg123 audio.mp3")
+            os.system("mpg123 melon.mp3")
 
         except sr.UnknownValueError:
             print("I don' understand")
